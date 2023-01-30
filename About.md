@@ -1,11 +1,14 @@
-# About
+# About the App
 
 ## Mobile
 
 ## Desktop
 
 
-### Legal information
+
+# About the Code
+
+## Legal information
 
 © Julian Schumacher 2023
 All rights reserved.
