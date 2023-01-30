@@ -1,1 +1,1 @@
-© Julian Schumacher 2023
+© Julian Schumacher 2023 All rights reserved.
