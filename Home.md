@@ -1,5 +1,8 @@
-Welcome to the Financer wiki!
+## Welcome to the Financer wiki!
 
-Here you can find all the information about the App and how to use it.
+On the following Pages you will learn a lot about the App, how to use it and even a few background information about the development.
 
 Contents:
+
+- [Home](https://github.com/TheIntuitiveCompany/Financer/wiki)
+- [About](https://github.com/TheIntuitiveCompany/Financer/wiki/About)
