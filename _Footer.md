@@ -1,4 +1,4 @@
-© Julian Schumacher 2023  
+© 2023 Julian Schumacher  
 All rights reserved.  
 
 [Contribute🚀](https://github.com/TheIntuitiveCompany/Financer/blob/main/CONTRIBUTING.md)
